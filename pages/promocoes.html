@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promoções do Dia — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html">Unidades</a></li>
+      <li><a href="../pages/cardapio.html">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html" class="active">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost btn-sm">Entrar</a>
+      <a href="cadastro.html" class="btn-primary btn-sm">Cadastrar</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="promo-banner" style="margin-top:68px">
+  <div class="promo-banner-text container">
+    🔥 Promoções do dia — <span>preços especiais somente hoje!</span> Aproveite antes que acabe.
+  </div>
+</div>
+
+<div class="page-header" style="margin-top:0">
+  <div class="container">
+    <span class="eyebrow">Ofertas exclusivas</span>
+    <h1>Promoções do Dia</h1>
+    <p>Combos e itens especiais com desconto. Válidos enquanto durar o estoque.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="promocoes-header">
+      <div>
+        <p style="font-size:.9rem;color:var(--ink-muted)">
+          <strong style="color:var(--ink)">4 promoções disponíveis</strong> para a unidade selecionada
+        </p>
+      </div>
+      <div class="promo-countdown">
+        ⏰ Expira em <span class="countdown-time" id="countdown">--:--:--</span>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="promocoes-grid" style="grid-template-columns: repeat(auto-fill, minmax(280px,1fr))">
+    </div>
+
+    <div style="margin-top:3rem;padding:1.25rem 1.5rem;background:var(--brand-lt);border-radius:var(--radius);border:1.5px solid rgba(46,125,50,.2)">
+      <p style="font-size:.85rem;color:var(--ink-muted)">
+        ℹ️ Promoções válidas para a <strong>unidade selecionada</strong>. Não cumuláveis com outros descontos. 
+        Disponibilidade sujeita ao estoque do dia. Imagens meramente ilustrativas.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section-dark" style="padding:3rem 0">
+  <div class="container" style="text-align:center">
+    <h2 style="font-family:var(--ff-display);color:#fff;margin-bottom:.75rem">Quer ver o cardápio completo?</h2>
+    <p style="color:#7DA87D;margin-bottom:1.75rem">Todos os nossos produtos disponíveis na sua unidade.</p>
+    <a href="cardapio.html" class="btn-primary" style="background:#fff;color:var(--brand-dk);border-color:#fff">Ver cardápio completo</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom container">
+    <p>©️ 2026 Rede Raízes do Nordeste.</p>
+    <p class="lgpd-note">Dados tratados conforme a LGPD.</p>
+  </div>
+</footer>
+<script src="../js/app.js"></script>
+</body>
+</html>

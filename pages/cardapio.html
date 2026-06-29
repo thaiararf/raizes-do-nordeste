@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardápio — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html">Unidades</a></li>
+      <li><a href="../pages/cardapio.html" class="active">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost btn-sm">Entrar</a>
+      <a href="cadastro.html" class="btn-primary btn-sm">Cadastrar</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <span class="eyebrow">Nossos produtos</span>
+    <h1>Cardápio</h1>
+    <p>Produtos frescos feitos na hora. Disponibilidade pode variar por unidade.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="unidade-selector">
+      <label for="unidade">📍 Unidade:</label>
+      <select id="unidade" onchange="mostrarToast('Cardápio atualizado para ' + this.options[this.selectedIndex].text, 'sucesso')">
+        <option>Recife — Centro</option>
+        <option>Recife — Boa Viagem</option>
+        <option>Fortaleza — Meireles</option>
+        <option>Salvador — Barra</option>
+        <option>João Pessoa — Centro</option>
+      </select>
+    </div>
+
+    <div class="filtros">
+      <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+      <button class="filtro-btn" data-filtro="salgados">🫓 Salgados</button>
+      <button class="filtro-btn" data-filtro="doces">🎂 Doces</button>
+      <button class="filtro-btn" data-filtro="bebidas">🥤 Bebidas</button>
+      <button class="filtro-btn" data-filtro="pratos">🍚 Pratos</button>
+      <button class="filtro-btn" data-filtro="combos">🍳 Combos</button>
+    </div>
+
+    <div class="menu-grid" id="cardapio-grid"></div>
+
+    <div style="margin-top:2rem;padding:1rem 1.25rem;background:var(--brand-lt);border-radius:8px;border:1.5px solid rgba(200,82,42,.2)">
+      <p style="font-size:.85rem;color:var(--ink-muted)">⚠️ Alguns produtos são sazonais e podem não estar disponíveis fora do período junino ou em determinadas unidades. Verifique a disponibilidade ao selecionar sua unidade.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom container">
+    <p>©️ 2026 Rede Raízes do Nordeste.</p>
+    <p class="lgpd-note">Dados tratados conforme a LGPD.</p>
+  </div>
+</footer>
+<script src="../js/app.js"></script>
+</body>
+</html>

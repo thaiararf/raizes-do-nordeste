@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div id="lgpd-banner" class="lgpd-banner" role="dialog" aria-label="Aviso de privacidade">
+  <div class="lgpd-content">
+    <div>
+      <strong>🍃 Sua privacidade importa</strong>
+      <p>Usamos seus dados para personalizar a experiência e o programa de fidelidade, conforme a <strong>Lei nº 13.709/2018 (LGPD)</strong>. Você pode revogar o consentimento a qualquer momento em <em>Minha Conta → Privacidade</em>.</p>
+    </div>
+    <div class="lgpd-actions">
+      <button onclick="aceitarLGPD()" class="btn-primary btn-sm">Aceitar e continuar</button>
+      <button onclick="recusarLGPD()" class="btn-ghost btn-sm">Só essenciais</button>
+    </div>
+  </div>
+</div>
+
+
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Início</a></li>
+      <li><a href="pages/unidade.html">Unidades</a></li>
+      <li><a href="pages/cardapio.html">Cardápio</a></li>
+      <li><a href="pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="pages/status.html">Meu Pedido</a></li>
+      <li><a href="pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="pages/login.html" class="btn-ghost btn-sm">Entrar</a>
+      <a href="pages/cadastro.html" class="btn-primary btn-sm">Cadastrar</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <span class="eyebrow">Desde 2018 · Recife para o Brasil</span>
+    <h1>Sabor nordestino,<br /><em>na palma da mão.</em></h1>
+    <p class="hero-sub">Peça pelo app, no totem ou pela web. Cuscuz, tapioca e muito mais chegando fresquinhos até você.</p>
+    <div class="hero-actions">
+      <a href="pages/unidade.html" class="btn-primary">Ver cardápio</a>
+      <a href="pages/pedido.html" class="btn-outline">Fazer pedido agora</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge">📱 App</span>
+      <span class="badge">🖥️ Totem</span>
+      <span class="badge">🌐 Web</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section-light">
+  <div class="container">
+    <h2 class="section-title">Peça do jeito que preferir</h2>
+    <p class="section-sub">Três canais integrados, uma única jornada.</p>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">📱</div>
+        <h3>Aplicativo</h3>
+        <p>Pedidos antecipados, promoções exclusivas e acúmulo de pontos no programa de fidelidade.</p>
+        <a href="pages/pedido.html" class="card-link">Pedir pelo app →</a>
+      </div>
+      <div class="card card-featured">
+        <div class="card-icon">🌐</div>
+        <h3>Web</h3>
+        <p>Acesse pelo navegador em qualquer dispositivo. Interface responsiva e rápida.</p>
+        <a href="pages/pedido.html" class="card-link">Pedir pela web →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">🖥️</div>
+        <h3>Totem</h3>
+        <p>Auto-atendimento na loja. Sem filas, sem espera. Retire no balcão em minutos.</p>
+        <a href="#" class="card-link">Disponível na loja →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Destaques do cardápio</h2>
+    <p class="section-sub">Produtos selecionados da unidade mais próxima.</p>
+    <div class="menu-grid" id="menu-grid">
+    </div>
+    <div class="center-action">
+      <a href="pages/cardapio.html" class="btn-outline">Ver cardápio completo</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section-dark">
+  <div class="container fidelidade-section">
+    <div class="fidelidade-text">
+      <span class="eyebrow light">Programa de fidelidade</span>
+      <h2>Cada pedido vale pontos.</h2>
+      <p>Acumule pontos, ganhe descontos progressivos e aproveite campanhas exclusivas. Quanto mais você pede, mais você ganha.</p>
+      <ul class="fidelidade-lista">
+        <li>⭐ 1 ponto a cada R$1,00 gasto</li>
+        <li>🎁 Resgate descontos a partir de 100 pontos</li>
+        <li>🏆 Níveis Bronze, Prata e Ouro</li>
+      </ul>
+      <a href="pages/cadastro.html" class="btn-primary">Quero participar</a>
+    </div>
+    <div class="fidelidade-card-wrapper">
+      <div class="fidelidade-card">
+        <div class="fidelidade-card-header">
+          <span class="fidelidade-nivel">🥇 Nível Ouro</span>
+          <span class="fidelidade-nome">Thaiara R.</span>
+        </div>
+        <div class="fidelidade-pontos">
+          <span class="pontos-valor">1.240</span>
+          <span class="pontos-label">pontos acumulados</span>
+        </div>
+        <div class="fidelidade-progress">
+          <div class="fidelidade-bar" style="width: 62%"></div>
+        </div>
+        <span class="fidelidade-meta">248 pontos para o próximo resgate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section-light">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">Só hoje</span>
+    <h2 class="section-title">Promoções imperdíveis 🔥</h2>
+    <p class="section-sub">Combos especiais com até 35% de desconto. Válidos por tempo limitado.</p>
+    <a href="pages/promocoes.html" class="btn-primary" style="font-size:1rem;padding:.9rem 2rem">Ver promoções do dia</a>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">Raízes<span>.</span></a>
+      <p class="footer-desc">Culinária nordestina com tecnologia e carinho desde 2018.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="pages/unidade.html">Unidades</a></li>
+      <li><a href="pages/cardapio.html">Cardápio</a></li>
+      <li><a href="pages/promocoes.html">Promoções 🔥</a></li>
+        <li><a href="pages/pedido.html">Fazer Pedido</a></li>
+        <li><a href="pages/status.html">Acompanhar Pedido</a></li>
+        <li><a href="pages/fidelidade.html">Fidelidade</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="pages/privacidade.html">Política de Privacidade</a></li>
+        <li><a href="pages/termos.html">Termos de Uso</a></li>
+        <li><a href="pages/lgpd.html">LGPD — Seus Dados</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="#">contato@raizesnordeste.com.br</a></li>
+        <li><a href="#">(81) 99999-0000</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <p>©️ 2026 Rede Raízes do Nordeste. Todos os direitos reservados.</p>
+    <p class="lgpd-note">Seus dados são tratados conforme a Lei 13.709/2018 (LGPD).</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

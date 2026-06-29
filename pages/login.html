@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html">Unidades</a></li>
+      <li><a href="../pages/cardapio.html">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cadastro.html" class="btn-primary btn-sm">Cadastrar</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="form-wrapper">
+  <h2>Bem-vinda de volta 👋</h2>
+  <p>Entre com sua conta para acessar o programa de fidelidade e seus pedidos.</p>
+
+  <form id="form-login" novalidate>
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" placeholder="seu@email.com" autocomplete="email" />
+      <span class="form-error"></span>
+    </div>
+    <div class="form-group">
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" placeholder="••••••••" autocomplete="current-password" />
+      <span class="form-error"></span>
+    </div>
+    <button type="submit" class="btn-primary" style="width:100%">Entrar</button>
+  </form>
+
+  <div class="form-divider"><span>ou</span></div>
+
+  <div class="form-footer">
+    Não tem conta? <a href="cadastro.html">Cadastre-se grátis</a>
+  </div>
+  <div class="form-footer" style="margin-top:.5rem">
+    <a href="privacidade.html" style="font-size:.78rem;color:var(--ink-muted)">Política de Privacidade · LGPD</a>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

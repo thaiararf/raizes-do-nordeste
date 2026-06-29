@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html">Unidades</a></li>
+      <li><a href="../pages/cardapio.html">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost btn-sm">Já tenho conta</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="form-wrapper" style="max-width:540px">
+  <h2>Crie sua conta 🌿</h2>
+  <p>Cadastre-se grátis e comece a acumular pontos no programa de fidelidade.</p>
+
+  <form id="form-cadastro" novalidate>
+    <div class="form-group">
+      <label for="nome">Nome completo</label>
+      <input type="text" id="nome" placeholder="Thaiara Rosa Fófano" autocomplete="name" />
+      <span class="form-error"></span>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" placeholder="(81) 99999-0000" autocomplete="tel" />
+        <span class="form-error"></span>
+      </div>
+      <div class="form-group">
+        <label for="nascimento">Data de nascimento</label>
+        <input type="date" id="nascimento" />
+        <span class="form-error"></span>
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" placeholder="seu@email.com" autocomplete="email" />
+      <span class="form-error"></span>
+    </div>
+    <div class="form-group">
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" placeholder="Mínimo 6 caracteres" autocomplete="new-password" />
+      <span class="form-error"></span>
+    </div>
+
+    <div class="consent-box">
+      <strong>🔒 Seus dados e a LGPD</strong>
+      <p style="margin-top:.5rem">Coletamos nome, e-mail, telefone e data de nascimento para criar sua conta e personalizar o programa de fidelidade. Seus dados são tratados conforme a <strong>Lei nº 13.709/2018 (LGPD)</strong>. Você pode solicitar acesso, correção ou exclusão a qualquer momento em <em>Minha Conta → Privacidade</em>.</p>
+    </div>
+
+    <div class="form-group" style="display:flex;gap:.75rem;align-items:flex-start">
+      <input type="checkbox" id="consentimento" style="width:auto;margin-top:3px;flex-shrink:0" />
+      <label for="consentimento" style="font-size:.85rem;font-weight:400;color:var(--ink-muted);cursor:pointer">
+        Li e aceito a <a href="privacidade.html" style="color:var(--brand)">Política de Privacidade</a> e o uso dos meus dados conforme descrito acima.
+      </label>
+    </div>
+
+    <div class="form-group" style="display:flex;gap:.75rem;align-items:flex-start">
+      <input type="checkbox" id="marketing" style="width:auto;margin-top:3px;flex-shrink:0" />
+      <label for="marketing" style="font-size:.85rem;font-weight:400;color:var(--ink-muted);cursor:pointer">
+        Quero receber promoções e novidades por e-mail. <em>(opcional)</em>
+      </label>
+    </div>
+
+    <button type="submit" class="btn-primary" style="width:100%;margin-top:.5rem">Criar conta grátis</button>
+  </form>
+
+  <div class="form-footer">
+    Já tem conta? <a href="login.html">Entrar</a>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

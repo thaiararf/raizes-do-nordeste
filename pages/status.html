@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Status do Pedido — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html">Unidades</a></li>
+      <li><a href="../pages/cardapio.html">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html" class="active">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost btn-sm">Entrar</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <span class="eyebrow">Acompanhe em tempo real</span>
+    <h1>Status do Pedido</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="status-card">
+      <p class="status-numero">Pedido #4766 · Raízes do Nordeste — Centro</p>
+      <h2 class="status-titulo">Em preparação 🍳</h2>
+
+      <div class="status-steps">
+        <div class="status-step">
+          <div class="step-icon done">✓</div>
+          <div>
+            <div class="step-label">Pedido recebido</div>
+            <div class="step-time">08:42 — Pagamento confirmado</div>
+          </div>
+        </div>
+        <div class="status-step">
+          <div class="step-icon done">✓</div>
+          <div>
+            <div class="step-label">Enviado para a cozinha</div>
+            <div class="step-time">08:43 — Cozinha notificada</div>
+          </div>
+        </div>
+        <div class="status-step">
+          <div class="step-icon active">🍳</div>
+          <div>
+            <div class="step-label">Em preparação</div>
+            <div class="step-time">Previsão: ~8 minutos</div>
+          </div>
+        </div>
+        <div class="status-step">
+          <div class="step-icon">🔔</div>
+          <div>
+            <div class="step-label">Pronto para retirada</div>
+            <div class="step-time">Aguardando...</div>
+          </div>
+        </div>
+        <div class="status-step">
+          <div class="step-icon">✅</div>
+          <div>
+            <div class="step-label">Entregue</div>
+            <div class="step-time">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;padding:1rem;background:var(--surface-2);border-radius:8px;border:1.5px solid var(--border)">
+        <p style="font-size:.85rem;font-weight:600;margin-bottom:.5rem">Resumo do pedido</p>
+        <p style="font-size:.85rem;color:var(--ink-muted)">1× Cuscuz Nordestino — R$ 12,90</p>
+        <p style="font-size:.85rem;color:var(--ink-muted)">1× Café Passado — R$ 5,50</p>
+        <p style="font-size:.85rem;font-weight:700;margin-top:.5rem">Total: R$ 18,40</p>
+      </div>
+
+      <div style="margin-top:1rem;text-align:center">
+        <a href="pedido.html" class="btn-outline btn-sm">Fazer novo pedido</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom container">
+    <p>©️ 2026 Rede Raízes do Nordeste.</p>
+    <p class="lgpd-note">Dados tratados conforme a LGPD.</p>
+  </div>
+</footer>
+<script src="../js/app.js"></script>
+</body>
+</html>

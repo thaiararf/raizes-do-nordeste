@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fazer Pedido — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html">Unidades</a></li>
+      <li><a href="../pages/cardapio.html">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html" class="active">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost btn-sm">Entrar</a>
+      <a href="cadastro.html" class="btn-primary btn-sm">Cadastrar</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <span class="eyebrow">Monte seu pedido</span>
+    <h1>Fazer Pedido</h1>
+    <p>Escolha os itens e finalize com segurança.</p>
+  </div>
+</div>
+
+<div class="container pedido-layout">
+  <div>
+    <div class="filtros">
+      <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+      <button class="filtro-btn" data-filtro="salgados">🫓 Salgados</button>
+      <button class="filtro-btn" data-filtro="doces">🎂 Doces</button>
+      <button class="filtro-btn" data-filtro="bebidas">🥤 Bebidas</button>
+      <button class="filtro-btn" data-filtro="combos">🍳 Combos</button>
+    </div>
+    <div class="menu-grid" id="cardapio-grid"></div>
+  </div>
+
+  <aside>
+    <div class="carrinho-box">
+      <h3>🛒 Seu pedido</h3>
+      <div id="carrinho-lista"></div>
+      <div class="carrinho-total">
+        <span>Total</span>
+        <span id="carrinho-total">R$ 0,00</span>
+      </div>
+
+      <div style="margin-top:1.5rem">
+        <p style="font-size:.82rem;font-weight:600;margin-bottom:.5rem;">Forma de pagamento</p>
+        <div class="pagamento-opcoes">
+          <button class="pag-btn ativo">💳 Cartão</button>
+          <button class="pag-btn">📱 Pix</button>
+          <button class="pag-btn">💵 Dinheiro</button>
+        </div>
+        <p style="font-size:.75rem;color:var(--ink-muted);margin-bottom:1rem;">O pagamento será processado por serviço externo seguro (PCI-DSS). Não armazenamos dados do cartão.</p>
+      </div>
+
+      <button id="btn-pagar" class="btn-primary" style="width:100%">Confirmar Pagamento</button>
+      <p style="font-size:.75rem;color:var(--ink-muted);text-align:center;margin-top:.75rem;">🔒 Transação criptografada</p>
+    </div>
+  </aside>
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom container">
+    <p>©️ 2026 Rede Raízes do Nordeste.</p>
+    <p class="lgpd-note">Dados tratados conforme a LGPD.</p>
+  </div>
+</footer>
+<script src="../js/app.js"></script>
+</body>
+</html>

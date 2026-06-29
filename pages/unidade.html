@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escolha sua Unidade — Raízes do Nordeste</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="../index.html" class="logo">Raízes<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/unidade.html" class="active">Unidades</a></li>
+      <li><a href="../pages/cardapio.html">Cardápio</a></li>
+      <li><a href="../pages/promocoes.html">Promoções 🔥</a></li>
+      <li><a href="../pages/pedido.html">Fazer Pedido</a></li>
+      <li><a href="../pages/status.html">Meu Pedido</a></li>
+      <li><a href="../pages/fidelidade.html">Fidelidade</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost btn-sm">Entrar</a>
+      <a href="cadastro.html" class="btn-primary btn-sm">Cadastrar</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <span class="eyebrow">Passo 1 de 2</span>
+    <h1>Escolha sua unidade</h1>
+    <p>O cardápio e a disponibilidade de produtos variam por unidade. Selecione a mais próxima de você.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div id="unidade-grid" class="unidade-grid">
+    </div>
+
+    <div class="unidade-btn-confirmar">
+      <button id="btn-confirmar-unidade" class="btn-primary" style="padding:.85rem 2.5rem;font-size:1rem" onclick="confirmarUnidade()" disabled>
+        Selecione uma unidade
+      </button>
+    </div>
+
+    <p style="text-align:center;margin-top:1rem;font-size:.82rem;color:var(--ink-muted)">
+      💡 Você pode trocar a unidade a qualquer momento dentro do cardápio.
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom container">
+    <p>©️ 2026 Rede Raízes do Nordeste.</p>
+    <p class="lgpd-note">Dados tratados conforme a LGPD.</p>
+  </div>
+</footer>
+<script src="../js/app.js"></script>
+</body>
+</html>
